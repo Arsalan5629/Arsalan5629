@@ -1,212 +1,399 @@
-# Hi, I'm Arsalan Ali 👋
+# 👋 Hi, I'm Arsalan Ali
 
-### AI Engineer | Generative AI | LLM Applications | Full-Stack Developer
+### AI Engineer in Progress | Full-Stack Developer | Prompt & Context Engineer
 
-I'm a Computer Science student passionate about building intelligent applications through **Artificial Intelligence, Generative AI, and Software Engineering**.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=AI+%26+LLM+Engineer+in+Progress;RAG+%7C+AI+Agents+%7C+Agentic+AI;Prompt+%26+Context+Engineering;Semantic+Search+%7C+Embeddings;Full-Stack+Developer;Building+AI-Powered+Applications;Learn+%E2%86%92+Build+%E2%86%92+Improve+%F0%9F%9A%80" />
+</p>
 
-I enjoy transforming ideas into practical solutions using Python, Large Language Models, Retrieval-Augmented Generation (RAG), AI Agents, and modern development technologies.
-
-Currently focused on developing my expertise in AI Engineering, building real-world projects, and solving challenging technical problems.
-
----
-
-## About Me
-
-- 🎓 BS Computer Science Student
-- 💼 Completed Internship at **QBS Co.**
-- 🤖 Interested in AI Engineering, Generative AI, and LLM Applications
-- 🧠 Exploring RAG, AI Agents, LangChain, and Context Engineering
-- 🔭 Working on AI-powered applications and computer vision projects
-- 💻 Practicing Data Structures & Algorithms and problem-solving
-- 🚀 Focused on building practical, scalable, and useful software solutions
-
-**My goal:** Become an AI Engineer capable of designing, developing, and deploying intelligent real-world applications.
+<p align="center">
+  <a href="https://github.com/Arsalan5629">
+    <img src="https://komarev.com/ghpvc/?username=Arsalan5629&label=Profile%20Views&style=for-the-badge&color=0e75b6" />
+  </a>
+  <a href="https://github.com/Arsalan5629?tab=followers">
+    <img src="https://img.shields.io/github/followers/Arsalan5629?style=for-the-badge&logo=github&label=Followers" />
+  </a>
+</p>
 
 ---
 
-## Technical Skills
+## 🧑‍💻 About Me
 
-### Programming Languages
+I'm a **BS Computer Science student** focused on becoming an **AI Engineer**, with a strong interest in building intelligent applications using modern LLM technologies.
 
+My approach combines **AI engineering, software engineering, and problem solving** to turn ideas into practical applications.
 
+### Currently focused on
 
+* 🤖 Large Language Models & Generative AI
+* 📚 Retrieval-Augmented Generation (RAG)
+* 🧠 Prompt & Context Engineering
+* ⚡ AI Agents & Agentic AI
+* 🔧 Tool & Function Calling
+* 🔎 Embeddings & Semantic Search
+* 🗄️ Vector Databases
+* 🧩 LLM Application Architecture
+* 🌐 Full-Stack Development
+* 💻 Data Structures & Algorithms
 
-\
+### 🎯 My Goal
 
-
-### AI & Generative AI
-
-
-
-\
-
-
-- Prompt Engineering & Context Engineering
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Agentic Workflows
-- Embeddings & Semantic Search
-- Vector Databases
-- LLM APIs & Tool Calling
-- Computer Vision
-- Model Integration
-
-### AI & Backend Frameworks
-
-
-
-\
-
-
-### Web Development
-
-
-
-\
-
-
-### Databases & Developer Tools
-
-
-
-
-
-
-
-\
-
+> **Build reliable, useful, and production-oriented AI systems that solve real-world problems.**
 
 ---
 
-## Featured Projects
+# 🧠 AI Engineering
 
-### 1. Tracker Failure Simulator
+### Core Technologies
 
-**Technologies:** Python, Computer Vision, FastAPI, OpenCV, Object Tracking
-
-Contributed to a tracking simulation platform focused on testing and evaluating object-tracking systems.
-
-- Worked with object-tracking workflows and computer vision components.
-- Explored tracking algorithms and detector integrations.
-- Worked with synthetic trajectories and tracking evaluation.
-- Explored performance metrics and dataset-based testing.
-
-### 2. Vision Detection AI
-
-**Technologies:** Python, Computer Vision, AI, Object Detection
-
-Worked on computer vision and AI-based detection workflows, exploring how intelligent vision systems can identify and process visual information.
-
-### 3. GenAI Chatbot
-
-**Technologies:** Python, Mistral, LangChain, LLMs
-
-Explored the development of conversational AI applications using Large Language Models.
-
-- LLM-powered question answering.
-- Prompt engineering and response generation.
-- LangChain-based application workflows.
-- Integration of language models into applications.
-
-### 4. Prompt Engineering Library
-
-**Technologies:** Python, Prompt Engineering, Generative AI
-
-A practical collection of prompting techniques, reusable prompts, and experiments for improving LLM interactions.
-
-- Structured prompt templates.
-- Prompt optimization and experimentation.
-- Different prompting strategies.
-- Reusable prompts for AI applications.
-
-### 5. Personal Portfolio Website
-
-**Technologies:** React, Next.js, JavaScript, Web Development
-
-A personal portfolio showcasing my technical skills, projects, experience, and professional journey.
-
-### 6. Data Structures & Algorithms
-
-**Technologies:** C++, Problem Solving, Algorithms
-
-Consistent practice of programming fundamentals, algorithmic thinking, and problem-solving.
-
-- Searching and sorting algorithms.
-- Recursion and data structures.
-- Graph algorithms.
-- Dynamic programming.
-- LeetCode problem-solving.
-
----
-
-## Currently Exploring
-
-| Area                | Technologies & Concepts                    |
-| ------------------- | ------------------------------------------ |
-| Generative AI       | LLMs, Mistral, Hugging Face                |
-| RAG                 | LangChain, Embeddings, Vector Search       |
-| AI Agents           | LangGraph, Tool Calling, Agentic Workflows |
-| AI Engineering      | LLM Applications, Evaluation, Architecture |
-| Computer Vision     | Object Detection, Tracking, OpenCV         |
-| Backend Development | Python, FastAPI, REST APIs                 |
-| Problem Solving     | DSA, Algorithms, LeetCode                  |
-
----
-
-## Professional Experience
-
-**QBS Co. — Internship**
-
-Completed a three-month internship, gaining practical exposure to professional development workflows and technical problem-solving.
-
----
-
-## GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Arsalan5629&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Arsalan5629\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="170" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Arsalan5629&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Arsalan5629\&layout=compact\&theme=github_dark\&hide_border=true)" height="170" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Arsalan5629&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Arsalan5629\&theme=github-dark-blue\&hide_border=true)" width="70%" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Arsalan5629&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Arsalan5629\&theme=github-compact\&hide_border=true)" width="100%" />
-\</p>
-
----
-
-## Let's Connect
-
-I'm always interested in connecting with developers, AI engineers, and people working on innovative technologies.
-
-\<p align="left">   \<a href="[https://github.com/Arsalan5629](https://github.com/Arsalan5629)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/arsalan-ali-08b74b282/](https://www.linkedin.com/in/arsalan-ali-08b74b282/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:arsalanabro1989\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-## My Development Philosophy
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
+</p>
 
 ```text
-        LEARN
-          ↓
-       EXPLORE
-          ↓
-        BUILD
-          ↓
-        TEST
-          ↓
-        DEBUG
-          ↓
-       IMPROVE
-          ↓
-        REPEAT
+LLMs
+Generative AI
+RAG
+Agentic AI
+AI Agents
+Prompt Engineering
+Context Engineering
+Embeddings
+Semantic Search
+Vector Search
+Tool Calling
+Function Calling
+Agent Memory
+Planning
+Reflection
+LLM Evaluation
+Local LLMs
 ```
 
-\<p align="center">
-&#x20; \<b>Building Intelligent Solutions. One Project at a Time. 🚀\</b>
-\</p>
+### AI Frameworks & Tools
 
-\<p align="center">
-&#x20; Thanks for visiting my GitHub profile!
-\</p>
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python" />
+
+</p>
+
+**Frameworks**
+
+`LangChain` `LangGraph` `LlamaIndex` `Hugging Face`
+
+**RAG & Vector Search**
+
+`ChromaDB` `PGVector` `Embeddings` `Semantic Search`
+
+**AI Application Development**
+
+`FastAPI` `Streamlit` `REST APIs` `LLM APIs`
+
+---
+
+# 🔎 Retrieval-Augmented Generation
+
+I'm actively building and experimenting with **RAG systems** that connect LLMs with external knowledge.
+
+### RAG Pipeline
+
+```text
+          Documents
+              │
+              ▼
+      Document Loading
+              │
+              ▼
+        Text Extraction
+              │
+              ▼
+          Chunking
+              │
+              ▼
+         Embeddings
+              │
+              ▼
+       Vector Database
+              │
+              ▼
+       Semantic Search
+              │
+              ▼
+      Relevant Context
+              │
+              ▼
+             LLM
+              │
+              ▼
+          Final Answer
+```
+
+### Technologies
+
+`Python` `LangChain` `Hugging Face` `ChromaDB` `PGVector`
+
+`PostgreSQL` `FastAPI` `Streamlit`
+
+---
+
+# 🤖 AI Agents & Agentic AI
+
+Currently exploring how LLMs can move beyond simple question-answering systems toward **goal-oriented AI applications**.
+
+### Areas I'm exploring
+
+* AI Agents
+* Agentic Workflows
+* Tool Calling
+* Function Calling
+* Agent Memory
+* Planning
+* Reflection
+* Self-Correction
+* Multi-Agent Systems
+* Agentic RAG
+* LLM Evaluation
+
+### Agent Architecture
+
+```text
+              User Goal
+                  │
+                  ▼
+             AI Agent
+                  │
+        ┌─────────┼─────────┐
+        ▼         ▼         ▼
+      Plan      Tools     Memory
+        │         │         │
+        └─────────┼─────────┘
+                  ▼
+              Reasoning
+                  │
+                  ▼
+             Final Result
+```
+
+---
+
+# 💻 Full-Stack Development
+
+AI applications need strong software engineering foundations.
+
+## Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,javascript" />
+</p>
+
+`C++` `C` `Python` `JavaScript` `SQL`
+
+## Frontend
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs" />
+</p>
+
+`HTML5` `CSS3` `Tailwind CSS` `React` `Next.js`
+
+## Backend
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+</p>
+
+`Node.js` `Express.js` `FastAPI` `Flask`
+
+`REST APIs` `API Integration`
+
+## Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
+</p>
+
+`PostgreSQL` `MongoDB` `MySQL`
+
+`SQLAlchemy` `PGVector` `ChromaDB`
+
+---
+
+# 🏗️ Featured Projects
+
+| Project                  | Stack                                         | What I Built                                                 |
+| ------------------------ | --------------------------------------------- | ------------------------------------------------------------ |
+| 🤖 **AI Tutor**          | Python · RAG · ChromaDB · FastAPI · Streamlit | AI-powered PDF question-answering system                     |
+| 📚 **Prompt Library**    | Prompt Engineering · LLMs                     | Practical collection of prompting techniques and experiments |
+| 🔎 **Semantic Search**   | Python · Embeddings · Vector DB               | Semantic similarity-based search system                      |
+| 📖 **Book Search API**   | FastAPI · PostgreSQL · SQLAlchemy             | Backend API for managing and searching books                 |
+| 🌐 **Portfolio Website** | React · Next.js · Express                     | Full-stack developer portfolio                               |
+| 🧠 **AI Agent Projects** | Python · LLMs · Tools                         | Experiments with agents, tools, workflows, and memory        |
+| 💻 **DSA Journey**       | C++                                           | Algorithms and problem-solving practice                      |
+
+---
+
+# 📚 Currently Learning
+
+## AI Engineering
+
+`Advanced RAG`
+
+`Agentic RAG`
+
+`AI Agents`
+
+`LangGraph`
+
+`Multi-Agent Systems`
+
+`Agent Memory`
+
+`Planning`
+
+`Reflection`
+
+`LLM Evaluation`
+
+`AI System Architecture`
+
+## LLM Reasoning & Research
+
+`Chain-of-Thought`
+
+`Self-Consistency`
+
+`Least-to-Most`
+
+`Tree of Thoughts`
+
+`Graph of Thoughts`
+
+`Reflexion`
+
+`Self-Refine`
+
+`Self-Verification`
+
+`Self-Correction`
+
+---
+
+# 🧩 Software Engineering
+
+### Fundamentals
+
+`OOP` · `Data Structures` · `Algorithms`
+
+`REST APIs` · `Database Design` · `API Integration`
+
+`Modular Architecture` · `Debugging` · `Error Handling`
+
+### Algorithms & Problem Solving
+
+* BFS & DFS
+* Binary Search
+* Dijkstra
+* Bellman-Ford
+* KMP
+* Sorting Algorithms
+* Huffman Coding
+* Activity Selection
+* 0/1 Knapsack
+* Longest Common Subsequence
+* Dynamic Programming
+* Greedy Algorithms
+* Traveling Salesman Problem
+
+---
+
+# 🛠️ Developer Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker" />
+</p>
+
+`Git` · `GitHub` · `VS Code` · `Postman`
+
+`pgAdmin` · `Linux` · `Docker`
+
+`REST APIs` · `JSON` · `Environment Variables`
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Arsalan5629&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arsalan5629&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Arsalan5629&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/Arsalan5629">
+  <img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+  
+
+<a href="https://www.linkedin.com/in/arsalan-ali-08b74b282/">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+  
+
+<a href="mailto:arsalanabro1989@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
+</p>
+
+<p align="center">
+
+<a href="https://github.com/Arsalan5629"><b>GitHub</b></a>
+  •   <a href="https://www.linkedin.com/in/arsalan-ali-08b74b282/"><b>LinkedIn</b></a>
+  •   <a href="mailto:arsalanabro1989@gmail.com"><b>Email</b></a>
+
+</p>
+
+---
+
+# 🧠 My Learning Philosophy
+
+```text
+        Learn
+          ↓
+      Understand
+          ↓
+        Build
+          ↓
+        Break
+          ↓
+       Debug
+          ↓
+       Improve
+          ↓
+        Repeat
+```
+
+> **Learn deeply. Build consistently. Break things. Debug relentlessly. Improve continuously.**
+
+---
+
+<p align="center">
+
+## 🚀 Building Today. Learning Every Day.
+
+### Thanks for visiting my profile!
+
+</p>
+
+provide me full updated professional readme for my github professional look
